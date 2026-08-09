@@ -1,0 +1,31 @@
+# Gradle / Android
+.gradle/
+build/
+**/build/
+local.properties
+*.iml
+.idea/
+.cxx/
+captures/
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+
+# Keystore / secrets
+*.jks
+*.keystore
+**/keystore.properties
+*.pem
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Generated / temp voice
+mp3/_tmp_wav/
+mp3/**/*.wav
+*.log

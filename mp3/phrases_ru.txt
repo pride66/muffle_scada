@@ -1,0 +1,18 @@
+voice_link_lost	Связь с контроллером потеряна
+voice_link_ok	Связь с контроллером восстановлена
+voice_continue	Продолжение
+voice_program_started	Программа запущена
+voice_pause	Пауза
+voice_stopped	Остановлено
+voice_alarm	Авария
+voice_step	Этап
+voice_step_ramp	Нагрев
+voice_step_hold	Выдержка
+voice_step_cool	Охлаждение
+voice_on	Голос включён
+voice_cmd_error	Ошибка команды
+voice_no_sensor	Нет датчика
+voice_runaway	Нет роста температуры
+voice_over_temp	Перегрев
+voice_wifi_searching	Ищу вайфай контроллера
+voice_no_wifi	Нет вайфая

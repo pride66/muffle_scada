@@ -1,0 +1,14 @@
+﻿voice_link_lost	Կապը վառարանի հետ կորել է
+voice_link_ok	Կապը վառարանի հետ վերականգնվել է
+voice_continue	Շարունակություն
+voice_program_started	Ծրագիրը գործարկված է
+voice_pause	Դադար
+voice_stopped	Կանգնեցված է
+voice_alarm	Վթար
+voice_step	Փուլ
+voice_on	Ձայնը միացված է
+voice_cmd_error	Հրամանի սխալ
+voice_no_sensor	Нет датчика
+voice_runaway	Нет роста температуры
+voice_over_temp	Перегрев
+

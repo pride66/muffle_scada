@@ -1,0 +1,27 @@
+Armenian voices via Narakeet
+https://www.narakeet.com/languages/armenian-text-to-speech/
+
+1) Open page above
+2) Voice: Nune (female) or Tigran (male)
+3) Format: mp3
+4) Paste text from narakeet_scripts\NAME.txt
+5) Download as NAME.mp3 into this folder (same name)
+6) Tell chat - I will rebuild APK
+
+Files to make:
+  voice_link_lost.mp3
+  voice_link_ok.mp3
+  voice_continue.mp3
+  voice_program_started.mp3
+  voice_pause.mp3
+  voice_stopped.mp3
+  voice_alarm.mp3
+  voice_step.mp3
+  voice_on.mp3
+  voice_cmd_error.mp3
+  voice_no_sensor.mp3
+  voice_runaway.mp3
+  voice_over_temp.mp3
+
+If you have Narakeet API key, send it in chat (or set env NARAKEET_API_KEY)
+and I will generate all files automatically.
